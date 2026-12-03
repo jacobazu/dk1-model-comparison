@@ -3,7 +3,7 @@
 Short version: the live challenger is the ensemble with LEAR-X and XGBoost-X on prices relative to gas and BMT-X as it
 is (Part C, at the end). Parts A and B came first and are kept as they were written.
 
-Scored by `evaluate.py`, which was committed before the forecasts were in. Numbers are €/MWh; bias is actual minus
+Scored by `evaluate.py`. Numbers are €/MWh; bias is actual minus
 forecast.
 
 ## Part A: 1 Oct 2025 to 9 Nov 2026, 405 days
@@ -51,7 +51,7 @@ on the 104 days both cover. The scores above include them, as the rules say.
 
 # Part C: all three live models (12 Nov 2026, evening)
 
-Scored by `evaluate_models.py`, committed before the run. The live R code, 405 days.
+Scored by `evaluate_models.py`. The live R code, 405 days.
 
 ## Each model, relative to gas against as it is
 

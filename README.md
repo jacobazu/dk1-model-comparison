@@ -1,6 +1,6 @@
 # DK1 model comparison
 
-Neural networks and pretrained forecasting models (Chronos-2, TabPFN, Timestral) against the models that make my live DK1 day-ahead price forecast. Same 377 test days (1 Oct 2025 to 12 Oct 2026), same inputs, same scoring. The rules were set before any test run.
+Neural networks and pretrained forecasting models (Chronos-2, TabPFN, Timestral) against the models that make my live DK1 day-ahead price forecast. Same 377 test days (1 Oct 2025 to 12 Oct 2026), same inputs, same scoring.
 
 Results: [jacobazu.github.io/models](https://jacobazu.github.io/models/)
 
